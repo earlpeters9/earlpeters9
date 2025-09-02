@@ -478,8 +478,7 @@ Your updated code should look like this:
      </ul>
      ```
 
-5. **Add three list items for your interests**  
-   - Inside the `<ul>` element, add three `<li>` elements to list your interests.
+5. **Add three list items for your interests**     - Inside the `<ul>` element, add three `<li>` elements to list your interests.
    - Inside each of the `<li>` elements, include one of your interests, such as `Coding`, `Football`, or `Sleeping`.
 
 After completing this TODO, your updated `<div class="content">` element should look like this:
